@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.openalpha-dev/easyquant-research",
+  "title": "EasyQuant Research",
+  "description": "Screen, backtest and factor-check A-shares, ETFs, US/HK stocks and futures. Research only.",
+  "version": "0.1.1",
+  "websiteUrl": "https://www.goeasyquant.com",
+  "repository": {
+    "url": "https://github.com/openalpha-dev/easyquant-research",
+    "source": "github",
+    "id": "1456567232"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://trade.goeasyquant.com/api/agent/v1/mcp"
+    }
+  ]
+}
